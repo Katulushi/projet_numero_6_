@@ -11,7 +11,7 @@ public class Main {
       pommade.setDate_expiration(LocalDate.of(2025,12,31));
 
 
-       System.out.println("la pommade s'appelle :"+ pommade.getNom_commercial());
+       System.out.println("La pommade s'appelle :"+ pommade.getNom_commercial());
        System.out.println("code :" + pommade.getCode());
        System.out.println("le nom du labo est:" +pommade.getLaboratoire());
        System.out.println("le prix de la pommade est de:" +pommade.getPrix());
