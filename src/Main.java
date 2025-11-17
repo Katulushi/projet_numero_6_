@@ -3,9 +3,9 @@ import java.time.LocalDate;
 public class Main {
      public static void main(String[] args) {
        Pommade pommade = new Pommade();
-       pommade.setNom_commercial("canfre");
+       pommade.setNom_commercial("Canfre");
        pommade.setCode(345);
-       pommade.setLaboratoire("europe");
+       pommade.setLaboratoire("Europe");
        pommade.setPrix((5000));
        pommade.setStock(50);
       pommade.setDate_expiration(LocalDate.of(2025,12,31));
