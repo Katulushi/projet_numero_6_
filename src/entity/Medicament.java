@@ -1,6 +1,10 @@
+package entity;
+import com.google.gson.Gson;
+
 import java.time.LocalDate;
 
-public class Pommade {
+
+public  abstract class Medicament {
     private String nom_commercial;
     private int code;
     private int prix;
@@ -8,18 +12,18 @@ public class Pommade {
     private int stock;
     private String laboratoire;
 
-
-    public Pommade(String nom_commercial,int code,int prix,LocalDate date_expiration,int stock,String laboratoire
+    public Medicament(String nom_commercial,int code,int prix,LocalDate date_expiration,int stock,String laboratoire
     ) {
-        this.nom_commercial =nom_commercial;
-        this.code = code;
-        this.prix = prix;
-        this.date_expiration = date_expiration;
-        this.stock = stock;
-        this.laboratoire = laboratoire;
-
+      this.nom_commercial =nom_commercial;
+      this.code = code;
+      this.prix = prix;
+      this.date_expiration = date_expiration;
+      this.stock = stock;
+      this.laboratoire = laboratoire;
     }
-    public Pommade() {}
+    public Medicament(){}
+
+
     public void setNom_commercial(String nom_commercial) {
         this.nom_commercial = nom_commercial;
     }
@@ -38,7 +42,6 @@ public class Pommade {
     public void setLaboratoire(String laboratoire) {
         this.laboratoire = laboratoire;
     }
-
     public String getNom_commercial() {
         return nom_commercial;
     }
@@ -59,13 +62,5 @@ public class Pommade {
         return laboratoire;
     }
 
-
-    }
-
-
-
-
-
-
-
+}
 

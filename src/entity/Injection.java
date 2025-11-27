@@ -1,18 +1,18 @@
-import java.time.LocalDate;
-public class Comprime {
+package entity;
 
-    private int dose;
-    private int nombre_comprime;
-    private LocalDate date_expiration;
-    private String nom_comprime;
-    private String couleur;
+import java.time.LocalDate;
+
+public class Injection extends Medicament {
     private String nom_commercial;
     private int code;
     private int prix;
+    private LocalDate date_expiration;
     private int stock;
     private String laboratoire;
+    private String type_auguille;
+    private String indication;
 
-    public Comprime(String nom_commercial,int code,int prix,LocalDate date_expiration,int stock,String laboratoire,int nombre_comprime,String nom_comprime,String couleur,int dose
+    public Injection(String nom_commercial,int code,int prix,LocalDate date_expiration,int stock,String laboratoire,String type_auguille, String indication
     ) {
         this.nom_commercial =nom_commercial;
         this.code = code;
@@ -20,11 +20,10 @@ public class Comprime {
         this.date_expiration = date_expiration;
         this.stock = stock;
         this.laboratoire = laboratoire;
-        this.code = code;
-        this.nombre_comprime =  nombre_comprime;
-        this.nom_comprime = nom_comprime;
+        this.type_auguille = type_auguille;
+        this.indication = indication;
     }
-    public Comprime(){}
+    public Injection(){}
     public void setNom_commercial(String nom_commercial) {
         this.nom_commercial = nom_commercial;
     }
@@ -43,17 +42,11 @@ public class Comprime {
     public void setLaboratoire(String laboratoire) {
         this.laboratoire = laboratoire;
     }
-    public void setDose(int dose) {
-        this.dose = dose;
+    public void setType_auguille(String type_auguille) {
+        this.type_auguille = type_auguille;
     }
-    public void setNombre_comprime(int nombre_comprime) {
-        this.nombre_comprime = nombre_comprime;
-    }
-    public  void setNom_comprime(String nom_comprime) {
-        this.nombre_comprime = nombre_comprime;
-    }
-    public void setCouleur(String couleur) {
-        this.couleur = couleur;
+    public void setIndication(String indication) {
+        this.indication = indication;
     }
 
     public String getNom_commercial() {
@@ -75,20 +68,12 @@ public class Comprime {
     public String getLaboratoire () {
         return laboratoire;
     }
-    public String getNom_comprime() {
-        return nom_comprime;
+    public String getType_auguille() {
+        return type_auguille;
     }
-    public int getNombre_comprime() {
-        return nombre_comprime;
-    }
-    public int getDose() {
-        return dose;
-    }
-    public String getCouleur() {
-        return couleur;
+    public String getIndication() {
+        return indication;
     }
 
 }
-
-
 
